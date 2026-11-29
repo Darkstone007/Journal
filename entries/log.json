@@ -1,6 +1,12 @@
 {
   "events": [
     {
+      "at": "2026-11-29T19:29:55.222Z",
+      "kind": "published",
+      "id": "2026-11-29-research-paper-literature-review",
+      "title": "Research Paper - Literature review"
+    },
+    {
       "at": "2026-10-22T18:17:28.946Z",
       "kind": "published",
       "id": "2026-10-19-building-meaning-atlas-the-struggles-changes-and",
