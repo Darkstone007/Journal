@@ -1,6 +1,18 @@
 {
   "posts": [
     {
+      "id": "2026-11-29-research-paper-literature-review",
+      "date": "2026-11-29",
+      "title": "Research Paper - Literature review",
+      "topics": [
+        "capstone",
+        "research paper"
+      ],
+      "images": [],
+      "excerpt": "While looking into the information on the paper, I came across a lot of opinions that were swaying my argument. I did not know how to approach it or even what the right way to…",
+      "published": true
+    },
+    {
       "id": "2026-10-19-building-meaning-atlas-the-struggles-changes-and",
       "date": "2026-10-19",
       "title": "Building Meaning Atlas, the struggles, changes and learning behind the website",
