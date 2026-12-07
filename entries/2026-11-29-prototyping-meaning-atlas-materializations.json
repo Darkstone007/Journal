@@ -1,0 +1,14 @@
+{
+  "id": "2026-11-29-prototyping-meaning-atlas-materializations",
+  "date": "2026-11-29",
+  "title": "Prototyping Meaning Atlas - Materializations",
+  "topics": [
+    "prototype",
+    "meaning atlas",
+    "materialization"
+  ],
+  "images": [],
+  "excerpt": "The project began with nodes that had lines that connected based off shared emotions and explanations of the word. The basis was that the words being shared were cultural-specific…",
+  "body": "The project began with nodes that had lines that connected based off shared emotions and explanations of the word. The basis was that the words being shared were cultural-specific expressions that could not be directly translated into English. Going through different variations that allowed people to input their own words and go through a library to see these expressions separate from the nodes. I took it a step further and gave people accounts to see all the words they added. A fault that appeared throughout the site was that it was text-heavy and very much just something to look at and scour through. There was no interactive element that showed a learning process through forms of media. \n\nFrom there I have moved onto creating a more visually appealing approach and brainstorming how to elevate the project. I then moved onto devising how it would be set up or presented, I moved towards a globe considering I am working with languages that spread across cultures. I think the globe represents the unity and diversity associated with the project. Using P5.js which was recommended by my advisor jack, I went along that route picking up the globe.gl library. There was an attempt to include a ML library for emotional visualiser. \n\nMoving forward from the visualized idea then started to model the environment which participants will be in to experience said model. The complete model is one that moving on form the globe to as a spherical shape to a world map like structure that has the world open flat with markers that indicate languages. The interaction allows for people to listen to the words read and learn about it while getting short interactive learning appearances and potentially multiple stations that house different fundamental interactions while remaining uniform in application. ",
+  "published": true
+}
