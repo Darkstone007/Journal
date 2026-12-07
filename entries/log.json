@@ -1,6 +1,12 @@
 {
   "events": [
     {
+      "at": "2026-12-07T08:13:42.659Z",
+      "kind": "published",
+      "id": "2026-12-10-consultation-on-portfolio",
+      "title": "Consultation on Portfolio"
+    },
+    {
       "at": "2026-12-07T07:34:07.285Z",
       "kind": "published",
       "id": "2026-11-29-prototyping-meaning-atlas-materializations",
