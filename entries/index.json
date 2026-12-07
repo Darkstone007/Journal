@@ -1,6 +1,19 @@
 {
   "posts": [
     {
+      "id": "2026-12-10-consultation-on-portfolio",
+      "date": "2026-12-10",
+      "title": "Consultation on Portfolio",
+      "topics": [
+        "consultation",
+        "website",
+        "portfolio"
+      ],
+      "images": [],
+      "excerpt": "I had my consultation about an updated version of my website for my portfolio, I needed to combine the media images of showcasing myself and about me page since the media page…",
+      "published": true
+    },
+    {
       "id": "2026-11-29-prototyping-meaning-atlas-materializations",
       "date": "2026-11-29",
       "title": "Prototyping Meaning Atlas - Materializations",
