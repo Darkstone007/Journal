@@ -1,6 +1,19 @@
 {
   "posts": [
     {
+      "id": "2026-11-29-prototyping-meaning-atlas-materializations",
+      "date": "2026-11-29",
+      "title": "Prototyping Meaning Atlas - Materializations",
+      "topics": [
+        "prototype",
+        "meaning atlas",
+        "materialization"
+      ],
+      "images": [],
+      "excerpt": "The project began with nodes that had lines that connected based off shared emotions and explanations of the word. The basis was that the words being shared were cultural-specific…",
+      "published": true
+    },
+    {
       "id": "2026-11-29-research-paper-literature-review",
       "date": "2026-11-29",
       "title": "Research Paper - Literature review",
