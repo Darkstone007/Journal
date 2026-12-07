@@ -1,6 +1,12 @@
 {
   "events": [
     {
+      "at": "2026-12-07T07:34:07.285Z",
+      "kind": "published",
+      "id": "2026-11-29-prototyping-meaning-atlas-materializations",
+      "title": "Prototyping Meaning Atlas - Materializations"
+    },
+    {
       "at": "2026-11-29T19:29:55.222Z",
       "kind": "published",
       "id": "2026-11-29-research-paper-literature-review",
