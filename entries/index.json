@@ -1,6 +1,19 @@
 {
   "posts": [
     {
+      "id": "2026-12-13-my-portfolio-website",
+      "date": "2026-12-13",
+      "title": "My portfolio website",
+      "topics": [
+        "website",
+        "portfolio",
+        "blog"
+      ],
+      "images": [],
+      "excerpt": "Inspiration I didn't really start from scratch, the site is built off my first Portfolio and my Journal so a lot of it was already mine. The dark and light button, the fade in…",
+      "published": true
+    },
+    {
       "id": "2026-12-10-consultation-on-portfolio",
       "date": "2026-12-06",
       "title": "Consultation on Portfolio",
