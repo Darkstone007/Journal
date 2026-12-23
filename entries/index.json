@@ -1,6 +1,19 @@
 {
   "posts": [
     {
+      "id": "2026-12-21-prototype-four-putting-the-words-on-a-map",
+      "date": "2026-12-21",
+      "title": "Prototype Four: Putting the Words on a Map",
+      "topics": [
+        "prototype",
+        "meaning atlas",
+        "materialization"
+      ],
+      "images": [],
+      "excerpt": "For Prototype Three I had a 3D globe with eight sample words on it. It looked nice, but the words weren’t real answers from anyone and there wasn’t much to do after you clicked…",
+      "published": true
+    },
+    {
       "id": "2026-12-23-prototype-three-the-emotional-globe",
       "date": "2026-12-20",
       "title": "Prototype Three: The Emotional Globe",
