@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "2026-12-23-prototype-three-the-emotional-globe",
+      "date": "2026-12-23",
+      "title": "Prototype Three: The Emotional Globe",
+      "topics": [
+        "prototype",
+        "meaning atlas",
+        "materialization"
+      ],
+      "images": [
+        "entries/images/2026-12-23-prototype-three-the-emotional-globe-1-f80c209b-9d73-4fec-99b0-e2f23d33b8a6-png.jpg"
+      ],
+      "excerpt": "What I made Before this prototype, Meaning Atlas was a website with a word web. It let people add words and open the accounts behind them, but it was mostly something you sat and…",
+      "published": true
+    },
+    {
       "id": "2026-12-13-my-portfolio-website",
       "date": "2026-12-13",
       "title": "My portfolio website",
